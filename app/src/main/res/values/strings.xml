@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">Soy fuerte.</string>
+    <string name="affirmation2">Creo en mí.</string>
+    <string name="affirmation3">Cada día aprendo algo nuevo.</string>
+    <string name="affirmation4">Puedo superar los desafíos.</string>
+    <string name="affirmation5">Mi esfuerzo vale la pena.</string>
+    <string name="affirmation6">Estoy creciendo con cada paso.</string>
+    <string name="affirmation7">Tengo la capacidad de mejorar.</string>
+    <string name="affirmation8">Elijo avanzar con confianza.</string>
+    <string name="affirmation9">Mis metas son posibles.</string>
+    <string name="affirmation10">Hoy puedo lograr algo importante.</string>
+</resources>
