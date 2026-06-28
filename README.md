@@ -35,21 +35,6 @@
 4. Esperar la sincronización de Gradle.
 5. Ejecutar la app en un emulador o dispositivo Android.
 
-## Cómo subir a GitHub
 
-Crear un repositorio vacío con este nombre:
 
-```text
-ipdm-oto-2025-cesar_caceres_app_affirmations
-```
 
-Luego ejecutar estos comandos desde la carpeta del proyecto:
-
-```bash
-git init
-git add .
-git commit -m "Implementa app Affirmations con lista desplazable e icono personalizado"
-git branch -M main
-git remote add origin https://github.com/TU_USUARIO/ipdm-oto-2025-cesar_caceres_app_affirmations.git
-git push -u origin main
-```
